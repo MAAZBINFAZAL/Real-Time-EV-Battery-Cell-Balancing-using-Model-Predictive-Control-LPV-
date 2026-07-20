@@ -1,0 +1,16 @@
+ArtifactType,Number,Description,SourceType,SourceDataFile
+Figure,1,Pack structure schematic,Model schematic,Fig1_pack_structure_data.mat
+Figure,2,Equivalent circuit model,Model schematic,Fig2_equivalent_circuit_data.mat
+Figure,3,Nominal ECM parameters,Implemented parameter model,Fig3_nominal_parameters_data.mat
+Figure,4,OCV versus SOC,Exact implemented polynomial,Fig4_ocv_soc_data.mat
+Figure,5,Constant-current J_t,Closed-loop simulation,Fig5_constant_tracking_data.mat
+Figure,6,Constant-current J_m,Closed-loop simulation,Fig6_constant_maxmin_data.mat
+Figure,7,Constant-current J_\Delta,Closed-loop simulation,Fig7_constant_spread_data.mat
+Figure,8,Constant minimum voltage and effort comparison,Closed-loop simulation,Fig8_constant_comparison_data.mat
+Figure,9,FTP speed and requested power,Published speed input plus reconstructed power,Fig9_ftp_speed_power_data.mat
+Figure,10,FTP cell-voltage comparison,Closed-loop simulation,Fig10_ftp_cell_voltages_data.mat
+Figure,11,FTP final minimum voltage and effort,Closed-loop simulation,Fig11_ftp_final_comparison_data.mat
+Table,1,ECM parameter variation,Implemented parameter structure,TableI_ECM_parameter_variation.csv
+Table,2,Constant-current simulation results,Closed-loop simulation,TableII_constant_current_results.csv
+Table,3,FTP-cycle simulation results,Closed-loop simulation,TableIII_FTP_cycle_results.csv
+Table,4,Measured QP computational time,Measured solver benchmark,TableIV_computational_time_ms.csv

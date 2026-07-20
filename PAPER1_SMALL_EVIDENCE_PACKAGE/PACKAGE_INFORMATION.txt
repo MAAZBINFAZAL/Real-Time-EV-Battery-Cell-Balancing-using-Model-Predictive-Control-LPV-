@@ -1,0 +1,24 @@
+PAPER 1 SMALL EVIDENCE PACKAGE
+========================================
+
+Project:
+Active Battery Cell Balancing by Real-Time MPC
+
+This package contains:
+1. All generated CSV comparison and result files
+2. Final paper_calibration.mat
+3. Small supporting MAT files
+4. No figures or large raw simulation files
+
+Figures are provided separately in:
+PAPER1_ALL_FIGURES.pdf
+
+Tables are provided separately in:
+PAPER1_ALL_TABLES.xlsx
+
+CSV files included: 17
+Small MAT files included: 10
+Optional MAT data size: 2.97 MB
+
+Important reproduction description:
+The package contains MATLAB simulation results generated from the nonlinear ECM, LPV linearization, tracking MPC, max-min MPC, and minimum-spread MPC implementations.

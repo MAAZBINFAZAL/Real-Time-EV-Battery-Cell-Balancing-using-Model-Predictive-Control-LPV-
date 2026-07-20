@@ -1,0 +1,8 @@
+Generated: 2026-06-21 16:18:07
+Figures generated: 11
+Tables generated: 4
+All result figures use simulation arrays, not traced paper curves.
+Figures 1-2 are programmatic schematics.
+Figures 3-4 use the implemented ECM and OCV definitions.
+Figures 5-11 use closed-loop simulation outputs.
+Tables II-III use simulation metrics. Table IV uses measured timing.

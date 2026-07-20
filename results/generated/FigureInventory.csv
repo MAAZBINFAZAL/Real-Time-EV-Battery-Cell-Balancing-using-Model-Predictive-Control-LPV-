@@ -1,0 +1,12 @@
+Figure,Description,SourceType,SourceDataFile
+1,Pack structure schematic,Model schematic,Fig1_pack_structure_data.mat
+2,Equivalent circuit model,Model schematic,Fig2_equivalent_circuit_data.mat
+3,Nominal ECM parameters,Implemented parameter model,Fig3_nominal_parameters_data.mat
+4,OCV versus SOC,Exact implemented polynomial,Fig4_ocv_soc_data.mat
+5,Constant-current J_t,Closed-loop simulation,Fig5_constant_tracking_data.mat
+6,Constant-current J_m,Closed-loop simulation,Fig6_constant_maxmin_data.mat
+7,Constant-current J_\Delta,Closed-loop simulation,Fig7_constant_spread_data.mat
+8,Constant minimum voltage and effort comparison,Closed-loop simulation,Fig8_constant_comparison_data.mat
+9,FTP speed and requested power,Published speed input plus reconstructed power,Fig9_ftp_speed_power_data.mat
+10,FTP cell-voltage comparison,Closed-loop simulation,Fig10_ftp_cell_voltages_data.mat
+11,FTP final minimum voltage and effort,Closed-loop simulation,Fig11_ftp_final_comparison_data.mat
